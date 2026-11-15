@@ -430,7 +430,7 @@
     <rdf:RDF>
       <ns:Work
          rdf:about="">
-        <dc:format>image/svg+xml</dc:format>
+        <dc:format>image/png</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
         <dc:title>System Preferences</dc:title>
@@ -474,7 +474,7 @@ Ulisse Perusin</dc:title>
       </ns:License>
       <cc:Work
          rdf:about="">
-        <dc:format>image/svg+xml</dc:format>
+        <dc:format>image/png</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
         <dc:title>Preferences</dc:title>

@@ -1,17 +1,17 @@
 .personality-page {
-  --test-ink: #edf5e9;
-  --test-muted: #a0b7ad;
-  --test-line: rgba(192, 224, 201, .19);
-  --test-green: #b7ee8b;
-  --test-coral: #ff9a76;
-  --test-mint: #79e0bf;
-  --test-panel: rgba(15, 44, 39, .66);
-  background-color: #071a1a;
+  --test-ink: #e3ffff;
+  --test-muted: #83a4a8;
+  --test-line: rgba(57, 245, 229, .2);
+  --test-green: #39f5e5;
+  --test-coral: #11b8c5;
+  --test-mint: #88f4eb;
+  --test-panel: rgba(3, 14, 15, .84);
+  background-color: #030708;
   color: var(--test-ink);
   font-family: 'Manrope', sans-serif;
 }
 .personality-page::after {
-  background: radial-gradient(ellipse at 75% 22%, rgba(80, 146, 97, .35), transparent 34%), radial-gradient(ellipse at 18% 44%, rgba(18, 123, 108, .36), transparent 38%), radial-gradient(ellipse at 77% 82%, rgba(187, 95, 76, .2), transparent 35%);
+  background: radial-gradient(ellipse at 75% 22%, rgba(0, 186, 174, .12), transparent 34%), radial-gradient(ellipse at 18% 44%, rgba(0, 100, 111, .14), transparent 38%);
 }
 .test-shell { max-width: 1180px; padding-top: 72px; }
 .language-switch { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 14px; margin: -35px 0 25px; color: var(--test-muted); font: 9px 'DM Mono', monospace; text-transform: uppercase; }
@@ -94,7 +94,7 @@
 .axis-track span, .score-track span { display: block; height: 100%; background: var(--test-green); }
 .axis-row strong, .score-row strong { color: var(--test-ink); font-weight: 400; text-align: right; }
 .score-row .score-track span { background: var(--test-coral); }
-.tritype-result { display: grid; grid-template-columns: .65fr 1fr; align-items: center; gap: 35px; margin-top: 15px; padding: 27px 25px; border: 1px solid rgba(121,224,191,.44); background: linear-gradient(110deg, rgba(28,92,72,.36), rgba(15,44,39,.52)); }
+.tritype-result { display: grid; grid-template-columns: .65fr 1fr; align-items: center; gap: 35px; margin-top: 15px; padding: 27px 25px; border: 1px solid rgba(136,244,235,.35); background: linear-gradient(110deg, rgba(0,62,62,.42), rgba(3,14,15,.84)); }
 .tritype-result .result-overline { margin-top: 0; }
 .tritype-result h2 { margin-top: 8px; color: var(--test-mint); font: 500 43px 'DM Mono', monospace; letter-spacing: .04em; }
 .tritype-result .result-description { margin-top: 0; }
