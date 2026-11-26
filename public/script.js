@@ -16,7 +16,7 @@ function createSiteHeader() {
     mount.innerHTML = `
       <header class="topbar">
         <a class="top-title" href="/" aria-label="Janorovic Volkov, Pravda Vítězí">
-          <img src="/assets/blackfox.png" alt="">
+          <img src="/assets/jano.png" alt="">
           <span class="brand-lockup">
             <span class="brand-name">Janorovic Volkov</span>
             <span class="brand-wordmark" lang="cs">Pravda Vítězí!</span>
@@ -40,7 +40,7 @@ function createSiteFooter() {
     }
     mount.innerHTML = `
       <footer class="site-footer">
-        <span>© <span id="year">${new Date().getFullYear()}</span> Janorovic Volkov</span>
+        <span>© <span id="year">${new Date().getFullYear()}</span> Janorovic Volkov 🦊💠</span>
         <span>Designed with curiosity <i>✦</i></span>
       </footer>`;
 }
