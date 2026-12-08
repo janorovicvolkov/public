@@ -17,7 +17,7 @@ function createSiteHeader() {
     mount.innerHTML = `
       <header class="topbar">
         <a class="top-title" href="/" aria-label="Janorovic Volkov, Pravda Vítězí">
-          <img src="/assets/jano.png" alt="">
+          <img src="/assets/jano.svg" alt="">
           <span class="brand-lockup">
             <span class="brand-name">Janorovic Volkov</span>
             <span class="brand-wordmark" lang="cs">Pravda Vítězí!</span>
