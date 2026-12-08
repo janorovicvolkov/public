@@ -26,6 +26,12 @@
        <priority>0.8000</priority>
   </url>
   <url>
+       <loc>https://janorovicvolkov.web.app/jano-tech/</loc>
+       <lastmod>2026-12-08T04:18:30+00:00</lastmod>
+       <changefreq>monthly</changefreq>
+       <priority>0.8000</priority>
+  </url>
+  <url>
        <loc>https://janorovicvolkov.web.app/disclaimer/</loc>
        <lastmod>2026-10-29T05:40:07+00:00</lastmod>
        <changefreq>daily</changefreq>

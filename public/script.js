@@ -8,6 +8,7 @@ function createSiteHeader() {
     const currentPath = window.location.pathname.replace(/\/$/, "") || "/";
     const links = [
         { label: "Projects", href: "/projects/" },
+        { label: "Jano Tech", href: "/jano-tech/" },
         { label: "Blogs", href: "/blogs/" },
         { label: "Profile", href: "/profile/" },
         { label: "Disclaimer", href: "/disclaimer/" },
